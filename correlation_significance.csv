@@ -1,0 +1,5 @@
+Variable 1,Variable 2,N,ρ,p-value,Sig.
+Life expectancy,GDP,2928,0.6299104014564848,2e-323,***
+Life expectancy,Schooling,2928,0.7791220179191081,0.0,***
+Life expectancy,Adult Mortality,2928,-0.650006967892821,0.0,***
+GDP,Schooling,2928,0.6437326562538731,0.0,***

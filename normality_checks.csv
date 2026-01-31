@@ -1,0 +1,5 @@
+Variable,Skewness,Kurtosis,Normal?,p-value
+Life expectancy,-0.638,-0.236,No,0.0000
+GDP,3.458,14.612,No,0.0000
+Schooling,-0.615,1.066,No,0.0000
+Adult Mortality,1.174,1.744,No,0.0000

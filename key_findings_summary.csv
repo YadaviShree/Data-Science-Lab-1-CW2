@@ -1,0 +1,9 @@
+Metric,Value,Significance
+Strongest correlation,Schooling (ρ = 0.779),p < 0.001
+Weakest correlation,Adult Mortality (ρ = -0.650),p < 0.001
+Developed vs Developing diff,0.0 years,p < 0.001
+GDP impact (regression),0.0001 years per $1K GDP,"CI: [0.0001, 0.0001]"
+Schooling impact (regression),1.8865 years per year schooling,"CI: [1.7793, 1.9974]"
+Top country (latest),Slovenia (88.0 yrs),GDP: $2730
+Bottom country (latest),Sierra Leone (51.0 yrs),GDP: $588
+Time trend (avg annual increase),~0.32 years/year,Global average
